@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font: 12px/1.4 system-ui, -apple-system, sans-serif; margin: 0; }
+      header { padding: 10px; border-bottom: 1px solid #ddd; display:flex; gap:8px; align-items:center; }
+      input { flex:1; padding:6px 8px; }
+      main { display:flex; height: calc(100vh - 45px); }
+      #list { width: 45%; border-right: 1px solid #ddd; overflow:auto; }
+      #detail { flex:1; overflow:auto; padding: 10px; white-space: pre-wrap; }
+      .row { padding: 8px 10px; border-bottom: 1px solid #eee; cursor:pointer; }
+      .row:hover { background:#f7f7f7; }
+      .muted { opacity:.7; }
+      .pill { display:inline-block; padding:2px 6px; border:1px solid #ddd; border-radius:999px; margin-left:6px; font-size:11px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <input id="q" placeholder="Filter (url / method / decoded text)" />
+      <button id="clear">Clear</button>
+    </header>
+    <main>
+      <div id="list"></div>
+      <div id="detail" class="muted">Select a hit…</div>
+    </main>
+
+    <script src="panel.js"></script>
+  </body>
+</html>

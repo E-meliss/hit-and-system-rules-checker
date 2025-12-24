@@ -1,0 +1,9 @@
+{
+  "name": "Hit Decoder",
+  "version": "0.1.0",
+  "manifest_version": 3,
+  "description": "Network hitlerini yakalar, base64 decode eder ve DevTools panelinde gösterir.",
+  "permissions": [],
+  "host_permissions": ["<all_urls>"],
+  "devtools_page": "devtools.html"
+}
